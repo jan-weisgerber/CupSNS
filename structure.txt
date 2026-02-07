@@ -1,0 +1,43 @@
+my-kicad-project/
+├── README.md
+├── LICENSE
+├── .gitignore
+
+├── kicad/
+│   ├── my_project.kicad_pro
+│   ├── my_project.kicad_sch
+│   ├── my_project.kicad_pcb
+│   ├── my_project.kicad_prl
+│   ├── my_project.kicad_dru
+│   ├── sym-lib-table
+│   ├── fp-lib-table
+│   └── project-local.kicad_wks
+
+├── libraries/
+│   ├── symbols/
+│   │   └── my_symbols.kicad_sym
+│   ├── footprints/
+│   │   └── my_footprints.pretty/
+│   │       ├── SOIC-8_Custom.kicad_mod
+│   │       └── ...
+│   └── 3dmodels/
+│       └── SOIC-8_Custom.step
+
+├── fabrication/
+│   ├── gerbers/
+│   ├── drill/
+│   ├── pick_and_place/
+│   ├── bom/
+│   └── panelization/
+
+├── docs/
+│   ├── schematics.pdf
+│   ├── pcb_3d.png
+│   └── assembly_notes.md
+
+├── scripts/
+│   └── export_bom.py
+
+└── hardware_versions/
+    ├── v1.0/
+    └── v1.1/

@@ -1,0 +1,45 @@
+# KiCad backup & temp files
+*.bak
+*.tmp
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_pro-bak
+*.kicad_prl-bak
+
+# Autosave
+_autosave-*
+
+# Cache / generated
+fp-info-cache
+sym-lib-table-bak
+fp-lib-table-bak
+
+# Plot & fabrication outputs (commit selectively)
+fabrication/**
+
+# KiCad local/workspace files
+# (workspace, cache and generated tables)
+kicad/sym-lib-table
+kicad/fp-lib-table
+kicad/project-local.kicad_wks
+*.kicad_wks
+*.kicad_pcb.lck
+
+# Libraries build/artifacts
+libraries/**/build/
+libraries/**/.cache
+
+# 3D models (large binaries; track selectively)
+libraries/3dmodels/*
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor junk
+.vscode/
+*.swp
+*.log
+
+# Python
+__pycache__/
