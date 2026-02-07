@@ -7,6 +7,7 @@ A KiCAD electronics project for a proximity sensor cup detection board.
 - **kicad/** - KiCAD project files (schematics, PCB layout)
 - **libraries/** - Symbol, footprint, and 3D model libraries
 - **fabrication/** - Manufacturing files (Gerbers, drill files, pick & place, BOM)
+- **cad/** - CAD project files (game base parts)
 - **hardware_versions/** - Versioned hardware releases
 
 ## Getting Started
