@@ -18,23 +18,35 @@ A KiCAD electronics project for a proximity sensor cup detection board.
 
 ## Gallery
 
-![Cup Detection Board - Front View](images/IMG_2964.JPEG)
-
-https://github.com/user/repo/assets/videos/FullSizeRender.mp4
-
-![Board Detail View 1](images/IMG_2961.JPEG)
-
-![Board Detail View 2](images/IMG_2962.JPEG)
-
-![Board Detail View 3](images/IMG_2963.JPEG)
-
-![Assembly View 1](images/IMG_2966.JPEG)
-
-![Assembly View 2](images/IMG_2967.JPEG)
-
-https://github.com/user/repo/assets/videos/IMG_2968.mp4
-
-https://github.com/user/repo/assets/videos/IMG_2973.mp4
+<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin: 20px 0;">
+    <div style="text-align: center;">
+    <img src="images/IMG_2967.JPEG" alt="Assembly View 2" style="width: 100%; border-radius: 8px;">
+  </div>
+  <div style="text-align: center;">
+    <img src="images/IMG_2968.gif" alt="Assembly Demo 1" style="width: 100%; border-radius: 8px;">
+  </div>
+  <div style="text-align: center;">
+    <img src="images/IMG_2973.gif" alt="Assembly Demo 2" style="width: 100%; border-radius: 8px;">
+  </div>
+  <div style="text-align: center;">
+    <img src="images/IMG_2964.JPEG" alt="Board Front View" style="width: 100%; border-radius: 8px;">
+  </div>
+  <div style="text-align: center;">
+    <img src="images/FullSizeRender.gif" alt="Product Overview" style="width: 100%; border-radius: 8px;">
+  </div>
+  <div style="text-align: center;">
+    <img src="images/IMG_2963.JPEG" alt="Board Detail 1" style="width: 100%; border-radius: 8px;">
+  </div>
+  <div style="text-align: center;">
+    <img src="images/IMG_2962.JPEG" alt="Board Detail 2" style="width: 100%; border-radius: 8px;">
+  </div>
+  <div style="text-align: center;">
+    <img src="images/IMG_2961.JPEG" alt="Board Detail 3" style="width: 100%; border-radius: 8px;">
+  </div>
+  <div style="text-align: center;">
+    <img src="images/IMG_2966.JPEG" alt="Assembly View 1" style="width: 100%; border-radius: 8px;">
+  </div>
+</div>
 
 ## Requirements
 
