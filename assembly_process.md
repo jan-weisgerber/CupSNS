@@ -11,3 +11,4 @@
 - PCB interconnects and protection: PCBs are connected with 2-pin cables routed underneath the PCBs. The tops of the PCBs are protected with epoxy after assembly.
 
 For further details or specific questions about materials, glue types, or test procedures, please contact me.
+
